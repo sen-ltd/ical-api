@@ -128,3 +128,9 @@ composer install
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/rfc-5545-is-a-200-page-spec-your-icalendar-feed-needs-about-150-lines-51k7
+<!-- /sen-publish:links -->
