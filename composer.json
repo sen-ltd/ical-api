@@ -1,0 +1,33 @@
+{
+    "name": "sen-ltd/ical-api",
+    "description": "A tiny PHP HTTP service that generates RFC 5545 iCalendar (.ics) feeds from JSON event data. Slim 4, no ical dependency — CRLF + line folding done by hand.",
+    "type": "project",
+    "license": "MIT",
+    "keywords": ["ical", "icalendar", "rfc5545", "calendar", "slim", "api", "microservice"],
+    "require": {
+        "php": ">=8.2",
+        "slim/slim": "^4.12",
+        "slim/psr7": "^1.6"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "SenLtd\\ICalApi\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SenLtd\\ICalApi\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit --no-coverage",
+        "serve": "php -S 0.0.0.0:8000 -t public public/index.php"
+    },
+    "config": {
+        "sort-packages": true,
+        "optimize-autoloader": true
+    }
+}
